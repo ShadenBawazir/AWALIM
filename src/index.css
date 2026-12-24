@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --awalim-navy: #101F38;
+    --awalim-ocean: #172D4B;
+    --awalim-twilight: #25466B;
+    --awalim-aqua: #55DDF2;
+    --awalim-ivory: #FFF0D8;
+    --awalim-lavender: #9C78D3;
+    --awalim-pink: #E78CB5;
+    --awalim-gold: #F6BD68;
+    --awalim-teal: #32B8B5;
+  }
+
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    background-color: #101F38;
+    color: #FFF0D8;
+    font-family: 'Plus Jakarta Sans', 'Cairo', system-ui, -apple-system, sans-serif;
+  }
+
+  [dir="rtl"] body,
+  [dir="rtl"] {
+    font-family: 'Cairo', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: 'Outfit', 'Cairo', system-ui, sans-serif;
+  }
+
+  [dir="rtl"] h1,
+  [dir="rtl"] h2,
+  [dir="rtl"] h3,
+  [dir="rtl"] .font-display {
+    font-family: 'Cairo', 'Outfit', system-ui, sans-serif;
+  }
+}
+
+/* Custom cozy scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #101F38;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #25466B;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #55DDF2;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

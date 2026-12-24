@@ -1,0 +1,6 @@
+{
+  "name": "AWALIM | عوالم",
+  "description": "Every Choice Shapes a World — An interactive 3D fantasy adventure game for children aged 7–15 teaching empathy, cooperation, and responsible decision-making.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
